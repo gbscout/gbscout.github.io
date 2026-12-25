@@ -61,8 +61,9 @@ export function ImportTab() {
         </div>
         <ul class="notes">
           <li>Leave a cell blank when the value is unknown. Do not type 0.</li>
-          <li>Columns that point to another record accept its ID, name or abbreviation. For events, use the organization and event name together, such as "HLC Demo Round 1".</li>
+          <li>Columns that point to another record accept its ID, name or abbreviation. For events, use the organization and event name together, such as "TNH Round 1".</li>
           <li>Separate several values in one cell with |. Type "none" when testing or laboratories are documented as none.</li>
+          <li>Write dates as 2026-01-31. Dates saved by Excel as 1/31/2026 also work, always read month first.</li>
           <li>Rows with an existing ID update that record. Rows with a blank ID are added.</li>
         </ul>
       </Panel>
