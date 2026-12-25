@@ -1,0 +1,232 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PepDex events",
+  "$comment": "Generated from src/lib/model.ts by \"npm run generate:schemas\". Do not edit by hand.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "groupBuyId",
+      "name",
+      "status",
+      "feeCurrency",
+      "shippingFeeStructure",
+      "adminFeeStructure",
+      "testingFeeStructure",
+      "verification"
+    ],
+    "properties": {
+      "id": {
+        "title": "Event ID",
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "groupBuyId": {
+        "title": "Group buy organization",
+        "$comment": "ID from data/group-buys.json",
+        "type": "string",
+        "minLength": 1
+      },
+      "name": {
+        "title": "Event name",
+        "type": "string",
+        "minLength": 1
+      },
+      "status": {
+        "title": "Event status",
+        "type": "string",
+        "enum": [
+          "Announced",
+          "Open",
+          "Closed",
+          "Awaiting Shipment",
+          "Testing in Progress",
+          "Awaiting Distribution",
+          "Completed",
+          "Cancelled",
+          "Unknown"
+        ]
+      },
+      "scheduledStart": {
+        "title": "Scheduled start date",
+        "description": "Originally announced opening date.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "scheduledEnd": {
+        "title": "Scheduled end date",
+        "description": "Originally announced closing date.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "actualStart": {
+        "title": "Actual start date",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "actualEnd": {
+        "title": "Actual end date",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "completionDate": {
+        "title": "Completion date",
+        "description": "Date fulfillment was completed.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "feeCurrency": {
+        "title": "Fee currency",
+        "description": "Three-letter code, such as USD.",
+        "type": "string",
+        "minLength": 1
+      },
+      "shippingFeeStructure": {
+        "title": "Shipping fee structure",
+        "type": "string",
+        "enum": [
+          "per_order",
+          "per_kit",
+          "per_vial",
+          "percentage",
+          "included",
+          "unknown"
+        ]
+      },
+      "shippingFeeAmount": {
+        "title": "Shipping fee amount",
+        "description": "Leave blank when unknown. Enter 0 only when the fee is documented as zero. For a percentage, enter 5 for 5%.",
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0
+      },
+      "adminFeeStructure": {
+        "title": "Admin fee structure",
+        "type": "string",
+        "enum": [
+          "per_order",
+          "per_kit",
+          "per_vial",
+          "percentage",
+          "included",
+          "unknown"
+        ]
+      },
+      "adminFeeAmount": {
+        "title": "Admin fee amount",
+        "description": "Leave blank when unknown. Enter 0 only when the fee is documented as zero. For a percentage, enter 5 for 5%.",
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0
+      },
+      "testingFeeStructure": {
+        "title": "Testing fee structure",
+        "type": "string",
+        "enum": [
+          "per_order",
+          "per_kit",
+          "per_vial",
+          "percentage",
+          "included",
+          "unknown"
+        ]
+      },
+      "testingFeeAmount": {
+        "title": "Testing fee amount",
+        "description": "Leave blank when unknown. Enter 0 only when the fee is documented as zero. For a percentage, enter 5 for 5%.",
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0
+      },
+      "laboratoryIds": {
+        "title": "Testing laboratories",
+        "description": "Keep \"Unknown\" when not announced. Choose \"None\" only when documented.",
+        "$comment": "IDs from data/laboratories.json. null means unknown; [] means documented as none.",
+        "type": [
+          "array",
+          "null"
+        ],
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "testingCovered": {
+        "title": "Testing covered (announced)",
+        "description": "What was announced for this event. Completed tests go in Testing records.",
+        "$comment": "IDs from data/testing-types.json. null means unknown; [] means documented as none.",
+        "type": [
+          "array",
+          "null"
+        ],
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "sourceReference": {
+        "title": "Source reference",
+        "description": "A public link, or a short description of where this came from.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "verification": {
+        "title": "Verification",
+        "description": "Choose Documented only when the source reference supports this record.",
+        "type": "string",
+        "enum": [
+          "Documented",
+          "Unverified"
+        ]
+      },
+      "notes": {
+        "title": "Notes",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "lastUpdated": {
+        "title": "Last updated",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "isDemo": {
+        "title": "Demonstration record",
+        "type": "boolean"
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PepDex peptides",
+  "$comment": "Generated from src/lib/model.ts by \"npm run generate:schemas\". Do not edit by hand.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "name",
+      "measurementUnit"
+    ],
+    "properties": {
+      "id": {
+        "title": "Peptide ID",
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "name": {
+        "title": "Full peptide name",
+        "type": "string",
+        "minLength": 1
+      },
+      "abbreviations": {
+        "title": "Abbreviations",
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "alternativeNames": {
+        "title": "Alternative names",
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "measurementUnit": {
+        "title": "Measurement unit",
+        "type": "string",
+        "enum": [
+          "mg",
+          "mcg",
+          "g",
+          "IU",
+          "mL"
+        ]
+      },
+      "notes": {
+        "title": "Notes",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "lastUpdated": {
+        "title": "Last updated",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "isDemo": {
+        "title": "Demonstration record",
+        "type": "boolean"
+      }
+    }
+  }
+}

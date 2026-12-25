@@ -1,0 +1,2 @@
+id,eventId,testingTypeId,status,peptideId,strength,strengthUnit,batch,laboratoryId,dateSubmitted,dateResultsPublished,reportUrl,sourceReference,verification,notes
+EXAMPLE (delete this row; leave id blank to create one),ev-example-round-1,M/P,Unknown,BPC-157,10,mg,,Example Lab,2026-01-31,2026-01-31,https://example.com/report.pdf,,Unverified,

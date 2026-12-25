@@ -1,0 +1,188 @@
+[
+  {
+    "id": "pep-semaglutide",
+    "name": "Semaglutide",
+    "abbreviations": [
+      "SEMA"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-tirzepatide",
+    "name": "Tirzepatide",
+    "abbreviations": [
+      "TIRZ",
+      "TZP"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-retatrutide",
+    "name": "Retatrutide",
+    "abbreviations": [
+      "RETA"
+    ],
+    "alternativeNames": [
+      "LY3437943"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-cagrilintide",
+    "name": "Cagrilintide",
+    "abbreviations": [
+      "CAGRI"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-bpc-157",
+    "name": "BPC-157",
+    "abbreviations": [
+      "BPC"
+    ],
+    "alternativeNames": [
+      "Body Protection Compound-157"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-tb-500",
+    "name": "Thymosin Beta-4",
+    "abbreviations": [
+      "TB4"
+    ],
+    "alternativeNames": [
+      "TB-500"
+    ],
+    "measurementUnit": "mg",
+    "notes": "Often listed as TB-500, a name also used for a shorter fragment. Check what the source describes.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-ghk-cu",
+    "name": "GHK-Cu",
+    "abbreviations": [
+      "GHK"
+    ],
+    "alternativeNames": [
+      "Copper Tripeptide-1"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-ipamorelin",
+    "name": "Ipamorelin",
+    "abbreviations": [
+      "IPA"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-cjc-1295-no-dac",
+    "name": "CJC-1295 without DAC",
+    "abbreviations": [
+      "CJC no DAC"
+    ],
+    "alternativeNames": [
+      "Modified GRF 1-29",
+      "Mod GRF 1-29"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-tesamorelin",
+    "name": "Tesamorelin",
+    "abbreviations": [
+      "TESA"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-mots-c",
+    "name": "MOTS-c",
+    "abbreviations": [
+      "MOTS"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-epitalon",
+    "name": "Epitalon",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Epithalon"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-selank",
+    "name": "Selank",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-semax",
+    "name": "Semax",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-thymosin-alpha-1",
+    "name": "Thymosin Alpha-1",
+    "abbreviations": [
+      "TA1"
+    ],
+    "alternativeNames": [
+      "Thymalfasin"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-hcg",
+    "name": "Human Chorionic Gonadotropin",
+    "abbreviations": [
+      "HCG"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "IU",
+    "notes": "Measured in IU. No conversion to milligrams is applied.",
+    "lastUpdated": "2026-12-24"
+  }
+]
