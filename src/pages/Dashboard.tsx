@@ -87,6 +87,13 @@ export function Dashboard() {
           <PriceExplorer rows={db.pricesByPeptide.get(peptide.id)!} params={params} title={`${peptide.name} price trend`} />
         </>
       )}
+      {!events.length && (
+        <Panel title="No events recorded yet">
+          <p>
+            Add organizations, events and prices in <a href="#/manage/records">Data Management</a>, then publish the files.
+          </p>
+        </Panel>
+      )}
       <div class="grid-2">
         <Panel title="Events started per month" note={undated ? `${count(undated, 'event')} without a start date left out.` : 'By actual start date, or scheduled start when the actual date is unknown.'}>
           <Columns label="Events started per month" periods={activity.periods} stacks={[{ name: 'events', color: 'var(--series-1)' }]} values={activity.values} />

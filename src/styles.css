@@ -319,6 +319,8 @@ td small { white-space: nowrap; }
 .bulk td input, .bulk td select { width: 100%; min-width: 72px; min-height: 32px; border-color: transparent; border-radius: 4px; background-color: transparent; }
 .bulk td input:hover, .bulk td select:hover { border-color: var(--border); }
 .bulk td input:focus, .bulk td select:focus { border-color: var(--accent); background-color: var(--surface); }
+.bulk td + td { border-left: 1px solid var(--border); }
+.bulk td select { min-width: 104px; }
 .bulk .pep input { min-width: 190px; }
 .bulk .calc { padding: 2px 10px; text-align: right; color: var(--muted); }
 .bulk .row-problems td { padding: 0 10px 6px; white-space: normal; }
@@ -354,6 +356,8 @@ code { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-si
   .steps { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .filter-row > .field, .filter-row > .joined, .filter-row .select { flex: 1 1 140px; min-width: 0; max-width: none; width: 100%; }
   .filter-row > .dates { flex-basis: 100%; }
+  .filter-row > .field > input { width: 100%; min-width: 0; }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
   .compare th:first-child { width: 120px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

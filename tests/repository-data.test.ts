@@ -9,6 +9,7 @@ import { TABLES, TABLE_NAMES } from '../src/lib/model.ts';
 import { csvTemplate, jsonSchema } from '../src/lib/schema.ts';
 import type { Dataset } from '../src/lib/types.ts';
 import { validateDataset } from '../src/lib/validate.ts';
+import { fixture, price } from './helpers.ts';
 
 const ajv = new Ajv({ strictTypes: false });
 addFormats.default(ajv);
@@ -33,12 +34,13 @@ describe('files in the repository', () => {
 
 describe('scale', () => {
   it('indexes and validates 40,000 prices across 2,000 events quickly', () => {
-    const ds = readDataset();
-    const { events, pricing, groupBuys, peptides } = ds;
-    const big: Dataset = { ...ds, testingRecords: [], events: [], pricing: [] };
-    for (let i = 0; i < 2000; i++) big.events.push({ ...events[0], id: `ev-${i}`, name: `Big ${i}`, groupBuyId: groupBuys[i % groupBuys.length].id });
+    // Uses its own records, so it still runs after the demonstration data is removed.
+    const ds = fixture({ pricing: [price({})] });
+    const { events, pricing } = ds;
+    const big: Dataset = { ...ds, events: [], pricing: [] };
+    for (let i = 0; i < 2000; i++) big.events.push({ ...events[0], id: `ev-${i}`, name: `Big ${i}` });
     for (let i = 0; i < 40000; i++)
-      big.pricing.push({ ...pricing[0], id: `pr-${i}`, eventId: `ev-${i % 2000}`, peptideId: peptides[i % 16].id, strength: 1 + Math.floor(i / 2000), revisionOf: null, revisionType: 'initial' });
+      big.pricing.push({ ...pricing[0], id: `pr-${i}`, eventId: `ev-${i % 2000}`, strength: 1 + Math.floor(i / 2000), revisionOf: null, revisionType: 'initial' });
     const start = performance.now();
     expect(buildDb(big).prices).toHaveLength(40000);
     validateDataset(big);
