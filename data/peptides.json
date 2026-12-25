@@ -318,5 +318,16 @@
     "measurementUnit": "mg",
     "notes": "Strength is the combined total of both ingredients.",
     "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-dsip",
+    "name": "DSIP",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Delta Sleep-Inducing Peptide"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
   }
 ]

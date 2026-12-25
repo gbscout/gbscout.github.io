@@ -65,10 +65,13 @@
     "testingFeeStructure": "unknown",
     "testingFeeAmount": null,
     "laboratoryIds": null,
-    "testingCovered": null,
-    "sourceReference": "The Shed New Year’s Special event flyer, seen 2026-12-24",
+    "testingCovered": [
+      "tt-mp",
+      "tt-endotoxins"
+    ],
+    "sourceReference": "The Shed New Year’s Special event flyers, seen 2026-12-24",
     "verification": "Documented",
-    "notes": "The flyer lists products without prices, so there are no pricing records yet: Reta 15 mg, Reta 20 mg, Tirz 20 mg, MOTSC 20 mg, KPV 10 mg, Wolverine 5/5 mg, GHKCU 50 mg, DSIP 10 mg. It does not state dates, fees or testing.",
+    "notes": "Two versions of the flyer were seen. The second adds prices, testing and 5AM 50 mg, and shows \"BB10 (TB4)\" where the first shows \"Wolverine 5/5 mg\". Testing is listed as \"M/P/E\", read as mass, purity and endotoxins, with LCMS and an \"M/P variance vial\". The flyer does not say which products are tested or name a laboratory. It does not state dates, fees or the kit size.",
     "lastUpdated": "2026-12-24"
   },
   {
