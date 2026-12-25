@@ -159,6 +159,12 @@ export function csvToRecords(table: TableName, text: string, ds: Dataset): { row
           else errs.push(`${f.label}: "${text}" is not a number.`);
           break;
         }
+        case 'date': {
+          // Excel rewrites 2026-01-31 as 1/31/2026 when it saves a CSV. Other forms are left for validation to reject.
+          const us = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(text);
+          raw[f.name] = us ? `${us[3]}-${us[1].padStart(2, '0')}-${us[2].padStart(2, '0')}` : text;
+          break;
+        }
         case 'bool':
           if (/^(true|yes|1)$/i.test(text)) raw[f.name] = true;
           else if (/^(false|no|0)$/i.test(text)) raw[f.name] = false;

@@ -39,6 +39,13 @@ describe('CSV', () => {
   it('reports unknown and missing columns', () => {
     expect(csvToRecords('peptides', 'nmae\nx', fixture()).errors).toHaveLength(3);
   });
+  it('reads dates the way Excel saves them, month first', () => {
+    const date = (d: string) => csvToRecords('groupBuys', `name,dateAdded\nX,${d}`, fixture()).rows[0].record.dateAdded;
+    expect(['2026-01-31', '1/31/2026', '12/24/2026'].map(date)).toEqual(['2026-01-31', '2026-01-31', '2026-12-24']);
+    // Not a real month, so it stays invalid and validation reports it.
+    expect(date('31/1/2026')).toBe('2026-31-01');
+    expect(date('1/31/26')).toBe('1/31/26');
+  });
   it('never assumes a unit or a pricing basis', () => {
     const { errors } = csvToRecords('pricing', 'eventId,peptideId,strength,price,recordedDate\nev-1,RETA,30,150,2026-01-01', fixture());
     expect(errors).toEqual(['Required column "strengthUnit" is missing.', 'Required column "pricingBasis" is missing.']);

@@ -2,8 +2,6 @@
 
 A static reference site for tracking and comparing peptide group buy organizations, events, prices, fees, testing coverage and completion times. It is a historical database, not a storefront.
 
-The repository ships with **fictional demonstration data**. Remove it before launch: see [Remove the demonstration data](#remove-the-demonstration-data).
-
 ## First-time setup on GitHub Pages
 
 1. In the repository, open **Settings**, then **Pages**.
@@ -37,7 +35,7 @@ Commit both files together when a change spans two tables, for example a new eve
 
 ### CSV imports
 
-Download templates from **Import** or `templates/`. The example row is skipped. Columns that point to another record accept an ID, a name or an abbreviation; for events, write the organization and event name together. Separate several values in one cell with `|`. Unit and pricing basis are always required, because they change the calculations.
+Download templates from **Import** or `templates/`. The example row is skipped. Columns that point to another record accept an ID, a name or an abbreviation; for events, write the organization and event name together. Separate several values in one cell with `|`. Dates are `2026-01-31`, or `1/31/2026` (month first) as Excel saves them. Unit and pricing basis are always required, because they change the calculations.
 
 `totalMilligrams`, `pricePerVial` and `pricePerMilligram` are optional. When present, they are checked against the row, which catches unit and kit-size mistakes. They are never stored.
 
@@ -45,22 +43,11 @@ Download templates from **Import** or `templates/`. The example row is skipped. 
 
 You can also edit `data/*.json` on GitHub or locally. Run `npm run validate` first if you work locally.
 
-## Remove the demonstration data
+## Demonstration data
 
-Demonstration records have `"isDemo": true`, and the site shows a banner while any organization or event has it.
+The fictional demonstration records were removed when the first real organizations were added. They remain in the Git history.
 
-```sh
-npm ci
-npm run demo:remove
-npm run validate
-git add data && git commit -m "Remove demonstration data" && git push
-```
-
-This removes the fictional organizations, events, prices, laboratories and testing records. It keeps the peptide directory and testing categories, which are real reference entries; edit or delete those in Data Management. If one of your own records still depends on a demonstration record, the command names it and changes nothing.
-
-Without a terminal: in GitHub, replace the contents of `group-buys.json`, `events.json`, `pricing.json`, `laboratories.json` and `testing-records.json` in `data/` with `[]`, in one commit.
-
-`npm run demo:generate` rebuilds the demonstration data. It refuses to run once real records exist.
+To try the site with sample data, work in a separate copy of the repository, empty the files in `data/` except `testing-types.json` and `site.json` to `[]`, and run `npm run demo:generate`. It refuses to run while real records exist. Every record it creates has `"isDemo": true`, the site shows a banner while any are present, and `npm run demo:remove` deletes them all.
 
 ## Development
 
