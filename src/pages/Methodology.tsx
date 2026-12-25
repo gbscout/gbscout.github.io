@@ -18,9 +18,9 @@ export function Methodology() {
   return (
     <>
       <PageHead title="Methodology">How figures are calculated, what the labels mean, and what this database cannot tell you.</PageHead>
-      <Panel title="What PepDex is">
+      <Panel title="What GBScout is">
         <p>
-          PepDex is a reference database of past and current peptide group buys. It does not sell, broker or recommend anything. Being listed is not an endorsement, and there are no quality or safety scores. Nothing here is medical advice.
+          GBScout is a reference database of past and current peptide group buys. It does not sell, broker or recommend anything. Being listed is not an endorsement, and there are no quality or safety scores. Nothing here is medical advice.
         </p>
       </Panel>
       <Panel title="Unknown values">

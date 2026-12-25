@@ -1,4 +1,4 @@
-# PepDex
+# GBScout
 
 A static reference site for tracking and comparing peptide group buy organizations, events, prices, fees, testing coverage and completion times. It is a historical database, not a storefront.
 

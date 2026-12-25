@@ -11,7 +11,7 @@ const root = import.meta.dirname;
 function staticData(): Plugin {
   const dirs = ['data', 'templates'];
   return {
-    name: 'pepdex-static-data',
+    name: 'gbscout-static-data',
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
         const path = (req.url ?? '').split('?')[0];
