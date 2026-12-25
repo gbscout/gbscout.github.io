@@ -184,5 +184,157 @@
     "measurementUnit": "IU",
     "notes": "Measured in IU. No conversion to milligrams is applied.",
     "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-pdrn",
+    "name": "PDRN",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Polydeoxyribonucleotide"
+    ],
+    "measurementUnit": "mg",
+    "notes": "A DNA fragment mixture, not a peptide.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-ahk-cu",
+    "name": "AHK-Cu",
+    "abbreviations": [
+      "AHK"
+    ],
+    "alternativeNames": [
+      "Copper Tripeptide-3"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-syn-ake",
+    "name": "Syn-Ake",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Dipeptide Diaminobutyroyl Benzylamide Diacetate"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-snap-8",
+    "name": "SNAP-8",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Acetyl Octapeptide-3"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-matrixyl-3000",
+    "name": "Matrixyl 3000",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": "A blend of palmitoyl tripeptide-1 and palmitoyl tetrapeptide-7.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-kpv",
+    "name": "KPV",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Lysine-Proline-Valine"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-nad",
+    "name": "NAD+",
+    "abbreviations": [
+      "NAD"
+    ],
+    "alternativeNames": [
+      "Nicotinamide Adenine Dinucleotide"
+    ],
+    "measurementUnit": "mg",
+    "notes": "A coenzyme, not a peptide.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-5-amino-1mq",
+    "name": "5-Amino-1MQ",
+    "abbreviations": [],
+    "alternativeNames": [
+      "5-Amino-1-methylquinolinium"
+    ],
+    "measurementUnit": "mg",
+    "notes": "A small molecule, not a peptide. Sold as different salts, so check which one the source describes.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-eloralintide",
+    "name": "Eloralintide",
+    "abbreviations": [],
+    "alternativeNames": [
+      "LY3841136"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-hgh",
+    "name": "Human Growth Hormone",
+    "abbreviations": [
+      "HGH"
+    ],
+    "alternativeNames": [
+      "Somatropin"
+    ],
+    "measurementUnit": "IU",
+    "notes": "Measured in IU. No conversion to milligrams is applied.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-wolverine",
+    "name": "Wolverine Blend",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": "BPC-157 with either TB-500 or TB4. Used when the source does not say which. Strength is the combined total of both ingredients.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-bpc-157-tb4",
+    "name": "BPC-157 + TB4 Blend",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": "Also sold as Wolverine, a name used for the TB-500 version too. Strength is the combined total of both ingredients.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-ghk-cu-kpv",
+    "name": "GHK-Cu + KPV Blend",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": "Strength is the combined total of both ingredients.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-dsip",
+    "name": "DSIP",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Delta Sleep-Inducing Peptide"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
   }
 ]

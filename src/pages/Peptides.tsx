@@ -25,7 +25,7 @@ export function PeptidesPage() {
             {
               events: new Set(rows.map((r) => r.event)).size,
               prices: rows.length,
-              usd: stats(rows.filter((r) => r.rec.currency === 'USD').map((r) => r.m.perMg)),
+              usd: stats(rows.filter((r) => r.rec.currency === 'USD' && r.rec.pricingBasis !== 'per_gram').map((r) => r.m.perMg)),
               last: rows.reduce<string | null>((a, r) => (a && a > r.rec.recordedDate ? a : r.rec.recordedDate), null),
               reports: (db.testsByPeptide.get(p.id) ?? []).filter((t) => recordCoverage(t) === 'documented').length,
             },
@@ -50,11 +50,11 @@ export function PeptidesPage() {
         key: k,
         label,
         num: true,
-        title: 'US dollar prices only.',
+        title: 'US dollar prices for filled vials only. Raw powder sold by the gram is left out.',
         sort: (p) => info.get(p.id)!.usd[k],
         cell: (p) => {
           const v = info.get(p.id)!.usd[k];
-          return v === null ? <Unknown title={p.measurementUnit === 'IU' ? 'IU is not converted to milligrams.' : 'No US dollar price per mg recorded.'}>Not available</Unknown> : perMg(v);
+          return v === null ? <Unknown title={p.measurementUnit === 'IU' ? 'IU is not converted to milligrams.' : 'No US dollar price per mg recorded for filled vials.'}>Not available</Unknown> : perMg(v);
         },
       })),
       { key: 'reports', label: 'Linked reports', num: true, sort: (p) => info.get(p.id)!.reports, cell: (p) => info.get(p.id)!.reports },
@@ -65,7 +65,7 @@ export function PeptidesPage() {
   const rows = useMemo(() => db.ds.peptides.filter((p) => !q || [p.name, ...p.abbreviations, ...p.alternativeNames].some((n) => nameKey(n).includes(nameKey(q)))), [db, q]);
   return (
     <>
-      <PageHead title="Peptides">Standardized names with their recorded prices. Per-milligram figures use US dollar prices.</PageHead>
+      <PageHead title="Peptides">Standardized names with their recorded prices. Per-milligram figures use US dollar prices for filled vials, not raw powder.</PageHead>
       <div class="filters">
         <div class="filter-row">
           <label class="field">
@@ -86,11 +86,12 @@ export function PeptidePage({ id, params }: { id: string; params: URLSearchParam
   const all = db.pricesByPeptide.get(id) ?? [];
   const rows = useMemo(() => filterPrices(all, { ...f, peptide: [] }), [all, f]);
   const byOrg = useMemo(() => {
-    const m = new Map<string, { key: string; org: string; id: string; currency: string; strength: number; rows: typeof rows }>();
+    const m = new Map<string, { key: string; org: string; id: string; currency: string; raw: boolean; rows: typeof rows }>();
     for (const r of rows) {
       if (r.corrected) continue;
-      const key = `${r.event.org.id}|${r.rec.currency}`;
-      if (!m.has(key)) m.set(key, { key, org: r.event.org.name, id: r.event.org.id, currency: r.rec.currency, strength: 0, rows: [] });
+      const raw = r.rec.pricingBasis === 'per_gram';
+      const key = `${r.event.org.id}|${r.rec.currency}|${raw}`;
+      if (!m.has(key)) m.set(key, { key, org: r.event.org.name, id: r.event.org.id, currency: r.rec.currency, raw, rows: [] });
       m.get(key)!.rows.push(r);
     }
     return [...m.values()].map((g) => ({ ...g, s: stats(g.rows.map((r) => r.m.perMg)) }));
@@ -128,6 +129,7 @@ export function PeptidePage({ id, params }: { id: string; params: URLSearchParam
           empty="No prices match."
           columns={[
             { key: 'org', label: 'Organization', sort: (g) => g.org, cell: (g) => <a href={`#/group-buys/${g.id}?peptide=${id}`}>{g.org}</a> },
+            { key: 'form', label: 'Form', sort: (g) => (g.raw ? 'Raw powder' : 'Vials'), cell: (g) => (g.raw ? 'Raw powder' : 'Vials') },
             { key: 'currency', label: 'Currency', sort: (g) => g.currency, cell: (g) => g.currency },
             { key: 'n', label: 'Prices', num: true, sort: (g) => g.rows.length, cell: (g) => g.rows.length },
             ...(['mean', 'median', 'min', 'max'] as const).map((k) => ({

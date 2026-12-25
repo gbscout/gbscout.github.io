@@ -20,6 +20,8 @@ describe('validation', () => {
     ['zero strength', 'pricing', [price({ strength: 0 })], /greater than 0/],
     ['fractional kits', 'pricing', [price({ vialsPerKit: 2.5 })], /whole number/],
     ['zero-vial kits', 'pricing', [price({ vialsPerKit: 0 })], /at least 1/],
+    ['per-gram prices for another quantity', 'pricing', [price({ pricingBasis: 'per_gram', vialsPerKit: null })], /strength of 1 g/],
+    ['per-gram prices with a kit size', 'pricing', [price({ pricingBasis: 'per_gram', strength: 1, strengthUnit: 'g' })], /has no kit/],
     ['missing required fields', 'events', [ev({ name: null })], /Event name is required/],
     ['reversed schedules', 'events', [ev({ scheduledStart: '2026-05-05', scheduledEnd: '2026-05-01' })], /before scheduled start/],
     ['completion before closing', 'events', [ev({ actualEnd: '2026-05-05', completionDate: '2026-05-01' })], /before the event closed/],

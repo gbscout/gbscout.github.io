@@ -64,10 +64,12 @@
       },
       "pricingBasis": {
         "title": "Pricing basis",
+        "description": "For raw powder sold per gram, enter a strength of 1 g and leave vials per kit blank.",
         "type": "string",
         "enum": [
           "per_kit",
-          "per_vial"
+          "per_vial",
+          "per_gram"
         ]
       },
       "price": {

@@ -59,7 +59,7 @@ export function BulkPrices() {
           if (!c) return;
           const t = v.trim();
           if (c === 'unit') r.unit = UNITS.find((u) => u.toLowerCase() === t.toLowerCase()) ?? t;
-          else if (c === 'basis') r.basis = /vial/i.test(t) ? 'per_vial' : /kit/i.test(t) ? 'per_kit' : t;
+          else if (c === 'basis') r.basis = /vial/i.test(t) ? 'per_vial' : /kit/i.test(t) ? 'per_kit' : /gram|^(\/|per )?g$/i.test(t) ? 'per_gram' : t;
           else r[c] = t;
         });
         next[i + y] = r;
@@ -196,10 +196,11 @@ export function BulkPrices() {
                           {unit && !UNITS.includes(unit as never) && <option>{unit}</option>}
                         </select>
                       ) : c === 'basis' ? (
-                        <select aria-label={`Pricing basis, row ${i + 1}`} value={r.basis} onChange={(e) => update(i, { basis: e.currentTarget.value })}>
+                        <select aria-label={`Pricing basis, row ${i + 1}`} value={r.basis} onChange={(e) => update(i, e.currentTarget.value === 'per_gram' ? { basis: 'per_gram', strength: '1', unit: 'g', vials: '' } : { basis: e.currentTarget.value })}>
                           <option value="per_kit">Per kit</option>
                           <option value="per_vial">Per vial</option>
-                          {!/^per_(kit|vial)$/.test(r.basis) && <option>{r.basis}</option>}
+                          <option value="per_gram">Per gram (raw powder)</option>
+                          {!/^per_(kit|vial|gram)$/.test(r.basis) && <option>{r.basis}</option>}
                         </select>
                       ) : (
                         <input

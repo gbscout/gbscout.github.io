@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "lab-accumark",
+    "name": "Accumark",
+    "abbreviations": [],
+    "country": null,
+    "website": null,
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "lab-amino-metrics",
+    "name": "Amino Metrics",
+    "abbreviations": [],
+    "country": null,
+    "website": null,
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  }
+]

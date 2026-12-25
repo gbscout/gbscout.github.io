@@ -35,6 +35,7 @@ export function Methodology() {
             ['Total milligrams per kit', 'Strength per vial × number of vials.'],
             ['Price per vial', 'Kit price ÷ number of vials, or the listed price when it is already per vial.'],
             ['Price per milligram', 'Kit price ÷ total milligrams in the kit. A $150 kit of ten 30 mg vials holds 300 mg, so it costs $0.50 per mg.'],
+            ['Raw powder', 'Sold per gram, with no vial or kit. Price per milligram is the gram price ÷ 1,000. It is averaged separately from filled vials, because the two are different products.'],
             ['Units', 'mg, mcg and g are converted to each other. IU and mL are never converted to milligrams, because that depends on the compound.'],
             ['Currencies', 'Never converted. Charts and averages use one currency at a time.'],
             ['Nominal strength', 'All figures use the labeled strength, not a measured amount.'],

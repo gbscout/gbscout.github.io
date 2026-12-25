@@ -38,5 +38,21 @@
     "description": "Screen for elements such as lead, arsenic, cadmium and mercury.",
     "notes": null,
     "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "tt-conformity",
+    "name": "Conformity",
+    "abbreviation": null,
+    "description": "Announced by organizers as \"conformity testing\". The sources so far do not define what is checked.",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "tt-dimer-aggregates",
+    "name": "Dimer and Aggregates",
+    "abbreviation": null,
+    "description": "Measures clumped protein, such as growth hormone dimers and larger aggregates.",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
   }
 ]

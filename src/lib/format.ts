@@ -18,6 +18,7 @@ export function money(v: number, currency = 'USD', maxDigits = 2): string {
   return f.format(v);
 }
 /** Per-milligram prices are small, so they keep a third decimal. */
+export const BASIS_UNIT = { per_kit: 'kit', per_vial: 'vial', per_gram: 'gram' } as const;
 export const perMg = (v: number, currency = 'USD') => money(v, currency, 3);
 
 const dateFormat = new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });

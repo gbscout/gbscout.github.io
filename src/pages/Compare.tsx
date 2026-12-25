@@ -2,7 +2,7 @@ import type { ComponentChildren } from 'preact';
 import { useMemo } from 'preact/hooks';
 import { stats, toMilligrams } from '../lib/calc.ts';
 import { eventCoverage, eventLabs, type Db, type EventRow, type PriceRow } from '../lib/db.ts';
-import { count, date, days, delay, fee, money, perMg } from '../lib/format.ts';
+import { BASIS_UNIT, count, date, days, delay, fee, money, perMg } from '../lib/format.ts';
 import { setParams } from '../router.ts';
 import { useDb } from '../store.ts';
 import { Badge, Completion, CoverageBadge, DateText, Empty, EventStatus, OrgStatus, PageHead, Panel, Segmented, Unknown, eventLabel, orgShort } from '../ui/base.tsx';
@@ -26,6 +26,7 @@ interface Item {
 
 const productKey = (p: PriceRow) => {
   const mg = toMilligrams(p.rec.strength, p.rec.strengthUnit);
+  if (p.rec.pricingBasis === 'per_gram') return `${p.peptide.id}|1 g raw powder`;
   return `${p.peptide.id}|${mg === null ? `${p.rec.strength} ${p.rec.strengthUnit}` : `${mg} mg`}`;
 };
 
@@ -124,8 +125,8 @@ function Comparison({ db, items, mode, all }: { db: Db; items: Item[]; mode: 'or
         <div key={c} class="price-cell">
           <strong>{latest.m.perMg !== null ? `${perMg(latest.m.perMg, c)} per mg` : latest.m.vialPrice !== null ? `${money(latest.m.vialPrice, c)} per vial` : <Unknown />}</strong>
           <small>
-            {money(latest.rec.price, c)} per {latest.rec.pricingBasis === 'per_kit' ? 'kit' : 'vial'}
-            {latest.rec.vialsPerKit === null ? ', kit size unknown' : `, ${latest.rec.vialsPerKit} vials`}
+            {money(latest.rec.price, c)} per {BASIS_UNIT[latest.rec.pricingBasis]}
+            {latest.rec.pricingBasis === 'per_gram' ? ', raw powder' : latest.rec.vialsPerKit === null ? ', kit size unknown' : `, ${latest.rec.vialsPerKit} vials`}
           </small>
           {mode === 'orgs' && (
             <small>

@@ -24,6 +24,8 @@ export interface PriceMetrics {
 export type PriceInput = Pick<PriceRecord, 'strength' | 'strengthUnit' | 'vialsPerKit' | 'pricingBasis' | 'price'>;
 
 export function priceMetrics(p: PriceInput): PriceMetrics {
+  // Raw powder has no vial or kit, so only the price per milligram applies.
+  if (p.pricingBasis === 'per_gram') return { kitPrice: null, vialPrice: null, totalMg: null, perMg: p.price / MG_PER_UNIT.g };
   const vials = p.vialsPerKit !== null && p.vialsPerKit > 0 ? p.vialsPerKit : null;
   const perKit = p.pricingBasis === 'per_kit';
   const kitPrice = perKit ? p.price : vials === null ? null : p.price * vials;
@@ -94,7 +96,8 @@ export function feeInclusive(p: PriceInput & { currency: string }, ev: FeeEvent,
   const m = priceMetrics(p);
   const missing: string[] = [];
   const assumptions: string[] = [];
-  if (m.kitPrice === null || p.vialsPerKit === null) missing.push('vials per kit');
+  if (p.pricingBasis === 'per_gram') missing.push('kit (sold as raw powder)');
+  else if (m.kitPrice === null || p.vialsPerKit === null) missing.push('vials per kit');
   const kit = m.kitPrice ?? 0;
   let total = kit;
   const fees: [string, FeeStructure, number | null][] = [

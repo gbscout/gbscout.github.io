@@ -11,7 +11,8 @@ export type TableName =
 
 export type Verification = 'Documented' | 'Unverified';
 export type FeeStructure = 'per_order' | 'per_kit' | 'per_vial' | 'percentage' | 'included' | 'unknown';
-export type PricingBasis = 'per_vial' | 'per_kit';
+/** `per_gram` is raw powder sold by weight, with no vials or kit. */
+export type PricingBasis = 'per_vial' | 'per_kit' | 'per_gram';
 export type RevisionType = 'initial' | 'price_change' | 'correction';
 
 export interface BaseRecord {
