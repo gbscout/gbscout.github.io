@@ -117,7 +117,7 @@ export const EventLink = ({ e, org = true }: { e: EventRow; org?: boolean }) => 
 
 export const PageHead = ({ title, children, actions, back }: { title: string; children?: ComponentChildren; actions?: ComponentChildren; back?: [string, string] }) => {
   useEffect(() => {
-    document.title = title === 'Dashboard' ? 'PepDex' : `${title} | PepDex`;
+    document.title = title === 'Dashboard' ? 'GBScout' : `${title} | GBScout`;
   }, [title]);
   return (
     <header class="page-head">

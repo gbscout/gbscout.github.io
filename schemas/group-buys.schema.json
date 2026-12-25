@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "PepDex group buy organizations",
+  "title": "GBScout group buy organizations",
   "$comment": "Generated from src/lib/model.ts by \"npm run generate:schemas\". Do not edit by hand.",
   "type": "array",
   "items": {

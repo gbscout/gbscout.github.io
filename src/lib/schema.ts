@@ -38,7 +38,7 @@ export function jsonSchema(t: TableName) {
   const def = TABLES[t];
   return {
     $schema: 'http://json-schema.org/draft-07/schema#',
-    title: `PepDex ${def.label.toLowerCase()}`,
+    title: `GBScout ${def.label.toLowerCase()}`,
     $comment: 'Generated from src/lib/model.ts by "npm run generate:schemas". Do not edit by hand.',
     type: 'array',
     items: {

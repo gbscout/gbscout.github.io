@@ -16,7 +16,7 @@ export function PricesPage({ params }: { params: URLSearchParams }) {
       <PageHead
         title="Price history"
         actions={
-          <button type="button" class="btn" disabled={!rows.length} onClick={() => download('pepdex-prices.csv', tableToCsv('pricing', rows.map((r) => r.rec), db.ds), 'text/csv')}>
+          <button type="button" class="btn" disabled={!rows.length} onClick={() => download('gbscout-prices.csv', tableToCsv('pricing', rows.map((r) => r.rec), db.ds), 'text/csv')}>
             Download CSV
           </button>
         }

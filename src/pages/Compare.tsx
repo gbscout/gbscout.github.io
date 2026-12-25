@@ -51,7 +51,7 @@ export function ComparePage({ params }: { params: URLSearchParams }) {
   });
   return (
     <>
-      <PageHead title="Compare">Put up to {MAX} events or organizations side by side. PepDex does not score or rank them.</PageHead>
+      <PageHead title="Compare">Put up to {MAX} events or organizations side by side. GBScout does not score or rank them.</PageHead>
       <div class="filters">
         <div class="filter-row">
           <Segmented label="Compare" value={mode} options={[['events', 'Events'], ['orgs', 'Organizations']]} onChange={(m) => setParams({ mode: m, id: null })} />

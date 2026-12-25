@@ -1,4 +1,4 @@
-# PepDex — Peptide Group Buy Market Intelligence Platform
+# GBScout — Peptide Group Buy Market Intelligence Platform
 
 ## About this file
 
@@ -15,7 +15,7 @@ Rules that are easiest to break by accident:
 
 ## 1. Project objective
 
-Build a fully functional, professional, responsive website called PepDex that serves as a centralized informational database for tracking and comparing peptide group buy organizations, individual group buy events, peptide pricing, testing coverage, fees, and event completion timelines.
+Build a fully functional, professional, responsive website called GBScout that serves as a centralized informational database for tracking and comparing peptide group buy organizations, individual group buy events, peptide pricing, testing coverage, fees, and event completion timelines.
 
 The website must allow users to search, filter, compare, and visualize historical data across multiple group buy organizations and events.
 

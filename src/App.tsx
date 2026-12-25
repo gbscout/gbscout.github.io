@@ -148,7 +148,7 @@ function usePreference(key: 'theme' | 'density', values: [string, string]) {
     const next = value === values[0] ? values[1] : values[0];
     root.dataset[key] = next;
     try {
-      localStorage.setItem(`pepdex-${key}`, next);
+      localStorage.setItem(`gbscout-${key}`, next);
     } catch {}
     set(next);
   };
@@ -193,7 +193,7 @@ export function App() {
       <nav class={menu ? 'side open' : 'side'} id="nav" aria-label="Main">
         <a class="brand" href="#/">
           <img src="./favicon.svg" width="28" height="28" alt="" />
-          PepDex
+          GBScout
         </a>
         <ul>
           {NAV.map(([href, label, icon]) => (
@@ -206,7 +206,7 @@ export function App() {
             </li>
           ))}
         </ul>
-        <p class="side-note">A reference database. PepDex does not sell anything, and being listed is not an endorsement.</p>
+        <p class="side-note">A reference database. GBScout does not sell anything, and being listed is not an endorsement.</p>
       </nav>
       {menu && <button type="button" class="scrim" aria-label="Close menu" onClick={() => setMenu(false)} />}
       <div class="column">

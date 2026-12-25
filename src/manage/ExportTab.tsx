@@ -12,7 +12,7 @@ export function ExportTab() {
       title="Export"
       note={countChanges(s.changes) ? 'Exports include the changes in your draft.' : 'Exports contain the published data.'}
       actions={
-        <button type="button" class="btn" onClick={() => download('pepdex-all-data.json', JSON.stringify(ds, null, 2), 'application/json')}>
+        <button type="button" class="btn" onClick={() => download('gbscout-all-data.json', JSON.stringify(ds, null, 2), 'application/json')}>
           Download everything as JSON
         </button>
       }

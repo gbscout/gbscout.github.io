@@ -73,7 +73,7 @@ export const useDraftDb = (): Db => dbOf(draftDataset(useStore()));
 
 const openDb = () =>
   new Promise<IDBDatabase>((resolve, reject) => {
-    const req = indexedDB.open('pepdex', 1);
+    const req = indexedDB.open('gbscout', 1);
     req.onupgradeneeded = () => req.result.createObjectStore('kv');
     req.onsuccess = () => resolve(req.result);
     req.onerror = () => reject(req.error);
