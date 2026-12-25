@@ -1,0 +1,93 @@
+[
+  {
+    "id": "gb-harborline",
+    "name": "Harborline Collective (Demo)",
+    "aliases": [
+      "HLC"
+    ],
+    "description": "Fictional organization with regular rounds and broad announced testing.",
+    "dateAdded": "2025-01-27",
+    "status": "Active",
+    "sourceReference": "https://example.com/demo/harborline",
+    "verification": "Documented",
+    "notes": "Fictional demonstration organization.",
+    "lastUpdated": "2026-12-24",
+    "isDemo": true
+  },
+  {
+    "id": "gb-summit",
+    "name": "Summit Row Buyers (Demo)",
+    "aliases": [
+      "SRB",
+      "Summit Row"
+    ],
+    "description": "Fictional organization with lower prices and longer delays.",
+    "dateAdded": "2025-03-10",
+    "status": "Active",
+    "sourceReference": "https://example.com/demo/summit",
+    "verification": "Documented",
+    "notes": "Fictional demonstration organization.",
+    "lastUpdated": "2026-12-24",
+    "isDemo": true
+  },
+  {
+    "id": "gb-cedar",
+    "name": "Cedar Lane Group (Demo)",
+    "aliases": [
+      "CLG"
+    ],
+    "description": "Fictional organization that lists prices per vial.",
+    "dateAdded": "2025-05-26",
+    "status": "Active",
+    "sourceReference": "https://example.com/demo/cedar",
+    "verification": "Documented",
+    "notes": "Fictional demonstration organization.",
+    "lastUpdated": "2026-12-24",
+    "isDemo": true
+  },
+  {
+    "id": "gb-tidewater",
+    "name": "Tidewater Exchange (Demo)",
+    "aliases": [
+      "TWX"
+    ],
+    "description": "Fictional organization with incomplete public information.",
+    "dateAdded": "2025-03-31",
+    "status": "Unknown",
+    "sourceReference": null,
+    "verification": "Unverified",
+    "notes": "Fictional demonstration organization.",
+    "lastUpdated": "2026-12-24",
+    "isDemo": true
+  },
+  {
+    "id": "gb-alder",
+    "name": "Alder Street Buy (Demo)",
+    "aliases": [
+      "ASB"
+    ],
+    "description": "Fictional organization that lists prices in euros.",
+    "dateAdded": "2026-01-05",
+    "status": "Active",
+    "sourceReference": "https://example.com/demo/alder",
+    "verification": "Documented",
+    "notes": "Fictional demonstration organization.",
+    "lastUpdated": "2026-12-24",
+    "isDemo": true
+  },
+  {
+    "id": "gb-granite",
+    "name": "Granite Point Co-op (Demo)",
+    "aliases": [
+      "GPC"
+    ],
+    "description": "Fictional organization that is no longer running events.",
+    "dateAdded": "2025-01-13",
+    "status": "Inactive",
+    "sourceReference": "https://example.com/demo/granite",
+    "verification": "Documented",
+    "notes": "Fictional demonstration organization.",
+    "lastUpdated": "2026-12-24",
+    "isDemo": true
+  }
+]

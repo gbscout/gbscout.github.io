@@ -1,0 +1,160 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PepDex testing records",
+  "$comment": "Generated from src/lib/model.ts by \"npm run generate:schemas\". Do not edit by hand.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "eventId",
+      "testingTypeId",
+      "status",
+      "verification"
+    ],
+    "properties": {
+      "id": {
+        "title": "Testing Record ID",
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "eventId": {
+        "title": "Event",
+        "$comment": "ID from data/events.json",
+        "type": "string",
+        "minLength": 1
+      },
+      "testingTypeId": {
+        "title": "Testing type",
+        "$comment": "ID from data/testing-types.json",
+        "type": "string",
+        "minLength": 1
+      },
+      "status": {
+        "title": "Testing status",
+        "type": "string",
+        "enum": [
+          "Not Included",
+          "Announced",
+          "Submitted",
+          "Results Published",
+          "Cancelled",
+          "Unknown"
+        ]
+      },
+      "peptideId": {
+        "title": "Peptide",
+        "description": "Leave blank when the product tested is not known.",
+        "$comment": "ID from data/peptides.json",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "strength": {
+        "title": "Strength per vial",
+        "type": [
+          "number",
+          "null"
+        ],
+        "exclusiveMinimum": 0
+      },
+      "strengthUnit": {
+        "title": "Strength unit",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "mg",
+          "mcg",
+          "g",
+          "IU",
+          "mL",
+          null
+        ]
+      },
+      "batch": {
+        "title": "Batch",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "laboratoryId": {
+        "title": "Testing laboratory",
+        "$comment": "ID from data/laboratories.json",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "dateSubmitted": {
+        "title": "Date submitted",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "dateResultsPublished": {
+        "title": "Date results published",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "reportUrl": {
+        "title": "COA or report URL",
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^https?://"
+      },
+      "sourceReference": {
+        "title": "Source reference",
+        "description": "A public link, or a short description of where this came from.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "verification": {
+        "title": "Verification",
+        "description": "Choose Documented only when the source reference supports this record.",
+        "type": "string",
+        "enum": [
+          "Documented",
+          "Unverified"
+        ]
+      },
+      "notes": {
+        "title": "Notes",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "lastUpdated": {
+        "title": "Last updated",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "isDemo": {
+        "title": "Demonstration record",
+        "type": "boolean"
+      }
+    }
+  }
+}

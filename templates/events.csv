@@ -1,0 +1,2 @@
+id,groupBuyId,name,status,scheduledStart,scheduledEnd,actualStart,actualEnd,completionDate,feeCurrency,shippingFeeStructure,shippingFeeAmount,adminFeeStructure,adminFeeAmount,testingFeeStructure,testingFeeAmount,laboratoryIds,testingCovered,sourceReference,verification,notes
+EXAMPLE (delete this row; leave id blank to create one),Example Group,Example name,Unknown,2026-01-31,2026-01-31,2026-01-31,2026-01-31,2026-01-31,USD,unknown,,unknown,,unknown,,Example Lab | Second Lab,M/P | Endotoxins,,Unverified,

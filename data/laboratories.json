@@ -1,0 +1,62 @@
+[
+  {
+    "id": "lab-northlight",
+    "name": "Northlight Analytical (Demo)",
+    "abbreviations": [
+      "NLA"
+    ],
+    "country": "United States",
+    "website": "https://example.com/northlight",
+    "notes": "Fictional laboratory.",
+    "lastUpdated": "2026-12-24",
+    "isDemo": true
+  },
+  {
+    "id": "lab-bluepeak",
+    "name": "Bluepeak Assay Works (Demo)",
+    "abbreviations": [
+      "BAW"
+    ],
+    "country": "Czech Republic",
+    "website": "https://example.com/bluepeak",
+    "notes": "Fictional laboratory.",
+    "lastUpdated": "2026-12-24",
+    "isDemo": true
+  },
+  {
+    "id": "lab-meridian",
+    "name": "Meridian Test Bench (Demo)",
+    "abbreviations": [
+      "MTB"
+    ],
+    "country": "Canada",
+    "website": "https://example.com/meridian",
+    "notes": "Fictional laboratory.",
+    "lastUpdated": "2026-12-24",
+    "isDemo": true
+  },
+  {
+    "id": "lab-quayside",
+    "name": "Quayside Microbiology (Demo)",
+    "abbreviations": [
+      "QSM"
+    ],
+    "country": "United Kingdom",
+    "website": "https://example.com/quayside",
+    "notes": "Fictional laboratory.",
+    "lastUpdated": "2026-12-24",
+    "isDemo": true
+  },
+  {
+    "id": "lab-fernhill",
+    "name": "Fernhill Laboratories (Demo)",
+    "abbreviations": [
+      "FHL"
+    ],
+    "country": null,
+    "website": null,
+    "notes": "Fictional laboratory.",
+    "lastUpdated": "2026-12-24",
+    "isDemo": true
+  }
+]

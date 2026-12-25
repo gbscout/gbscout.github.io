@@ -1,0 +1,42 @@
+[
+  {
+    "id": "tt-mp",
+    "name": "Mass and Purity",
+    "abbreviation": "M/P",
+    "description": "Measured peptide mass per vial and chromatographic purity.",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "tt-endotoxins",
+    "name": "Endotoxins",
+    "abbreviation": null,
+    "description": "Bacterial endotoxin level.",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "tt-sterility",
+    "name": "Sterility",
+    "abbreviation": null,
+    "description": "Test for viable microbial growth.",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "tt-fentanyl",
+    "name": "Fentanyl",
+    "abbreviation": null,
+    "description": "Screen for fentanyl contamination.",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "tt-heavy-metals",
+    "name": "Heavy Metals",
+    "abbreviation": null,
+    "description": "Screen for elements such as lead, arsenic, cadmium and mercury.",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  }
+]

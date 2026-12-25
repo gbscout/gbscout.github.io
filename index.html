@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="PepDex is a reference database of peptide group buy events, prices, fees, testing coverage and completion times." />
+    <meta name="color-scheme" content="light dark" />
+    <title>PepDex</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script>
+      // Set before first paint so the page does not flash the wrong theme.
+      try {
+        const root = document.documentElement;
+        const theme = localStorage.getItem('pepdex-theme');
+        root.dataset.theme = theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        root.dataset.density = localStorage.getItem('pepdex-density') || 'comfortable';
+      } catch {}
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </head>
+  <body>
+    <div id="app">
+      <p style="font: 16px system-ui, sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1rem">
+        Loading PepDex. If this message stays, the site was published without being built: in the repository, open
+        Settings, then Pages, and set Source to GitHub Actions.
+      </p>
+      <noscript>PepDex needs JavaScript to display its data.</noscript>
+    </div>
+  </body>
+</html>

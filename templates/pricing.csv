@@ -1,0 +1,2 @@
+id,eventId,peptideId,strength,strengthUnit,vialsPerKit,pricingBasis,price,currency,recordedDate,revisionType,revisionOf,sourceReference,verification,notes,totalMilligrams,pricePerVial,pricePerMilligram
+EXAMPLE (delete this row; leave id blank to create one),ev-example-round-1,BPC-157,10,mg,10,per_kit,60,USD,2026-01-31,initial,,,Unverified,,100,6,0.6

@@ -1,0 +1,105 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PepDex group buy organizations",
+  "$comment": "Generated from src/lib/model.ts by \"npm run generate:schemas\". Do not edit by hand.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "name",
+      "status",
+      "verification"
+    ],
+    "properties": {
+      "id": {
+        "title": "Group Buy ID",
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "name": {
+        "title": "Group buy name",
+        "type": "string",
+        "minLength": 1
+      },
+      "aliases": {
+        "title": "Alternative names or abbreviations",
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "description": {
+        "title": "Description",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "dateAdded": {
+        "title": "Date added",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "status": {
+        "title": "Status",
+        "type": "string",
+        "enum": [
+          "Active",
+          "Inactive",
+          "Unknown"
+        ]
+      },
+      "archived": {
+        "title": "Archived",
+        "description": "Archived organizations stay in the data but are hidden from the default list.",
+        "type": "boolean"
+      },
+      "sourceReference": {
+        "title": "Source reference",
+        "description": "A public link, or a short description of where this came from.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "verification": {
+        "title": "Verification",
+        "description": "Choose Documented only when the source reference supports this record.",
+        "type": "string",
+        "enum": [
+          "Documented",
+          "Unverified"
+        ]
+      },
+      "notes": {
+        "title": "Notes",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "lastUpdated": {
+        "title": "Last updated",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "isDemo": {
+        "title": "Demonstration record",
+        "type": "boolean"
+      }
+    }
+  }
+}

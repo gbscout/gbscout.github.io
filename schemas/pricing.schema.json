@@ -1,0 +1,149 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PepDex pricing records",
+  "$comment": "Generated from src/lib/model.ts by \"npm run generate:schemas\". Do not edit by hand.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "eventId",
+      "peptideId",
+      "strength",
+      "strengthUnit",
+      "pricingBasis",
+      "price",
+      "currency",
+      "recordedDate",
+      "revisionType",
+      "verification"
+    ],
+    "properties": {
+      "id": {
+        "title": "Pricing Record ID",
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "eventId": {
+        "title": "Event",
+        "$comment": "ID from data/events.json",
+        "type": "string",
+        "minLength": 1
+      },
+      "peptideId": {
+        "title": "Peptide",
+        "$comment": "ID from data/peptides.json",
+        "type": "string",
+        "minLength": 1
+      },
+      "strength": {
+        "title": "Strength per vial",
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "strengthUnit": {
+        "title": "Strength unit",
+        "type": "string",
+        "enum": [
+          "mg",
+          "mcg",
+          "g",
+          "IU",
+          "mL"
+        ]
+      },
+      "vialsPerKit": {
+        "title": "Vials per kit",
+        "description": "Leave blank when unknown.",
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1
+      },
+      "pricingBasis": {
+        "title": "Pricing basis",
+        "type": "string",
+        "enum": [
+          "per_kit",
+          "per_vial"
+        ]
+      },
+      "price": {
+        "title": "Listed price",
+        "type": "number",
+        "minimum": 0
+      },
+      "currency": {
+        "title": "Currency",
+        "description": "Three-letter code, such as USD.",
+        "type": "string",
+        "minLength": 1
+      },
+      "recordedDate": {
+        "title": "Price recorded date",
+        "description": "Date the price was observed.",
+        "type": "string",
+        "format": "date"
+      },
+      "revisionType": {
+        "title": "Revision type",
+        "type": "string",
+        "enum": [
+          "initial",
+          "price_change",
+          "correction"
+        ]
+      },
+      "revisionOf": {
+        "title": "Revises pricing record",
+        "description": "ID of the earlier record this one replaces.",
+        "$comment": "ID from data/pricing.json",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "sourceReference": {
+        "title": "Source reference",
+        "description": "A public link, or a short description of where this came from.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "verification": {
+        "title": "Verification",
+        "description": "Choose Documented only when the source reference supports this record.",
+        "type": "string",
+        "enum": [
+          "Documented",
+          "Unverified"
+        ]
+      },
+      "notes": {
+        "title": "Notes",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "lastUpdated": {
+        "title": "Last updated",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "isDemo": {
+        "title": "Demonstration record",
+        "type": "boolean"
+      }
+    }
+  }
+}
