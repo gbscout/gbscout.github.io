@@ -13,6 +13,16 @@ Rules that are easiest to break by accident:
 - Never overwrite historical prices (section 3F) or fabricate missing ones (section 10).
 - No secrets or participant data in the repository (sections 2 and 14).
 
+## Reading flyers and announcements
+
+Confirmed conventions. Something the source states itself takes precedence.
+
+- A kit is 10 vials and a half kit is 5 vials.
+- Product codes: RT, R and RETA are retatrutide. TR and TIRZ are tirzepatide. ELO is eloralintide. H is human growth hormone, in IU. 5AM is 5-Amino-1MQ. BB is a BPC-157 and TB4 blend when marked TB4, so BB10 (TB4) is 5 mg of each.
+- "Wolverine" is BPC-157 with either TB-500 or TB4. Record which one only when the source says so. Otherwise use the Wolverine Blend entry.
+- Raw powder sold by weight uses the `per_gram` pricing basis, with a strength of 1 g and no kit size. It is averaged apart from vials.
+- Leave dates, fees and laboratories unknown when the source does not state them, and keep the printed product label in the notes.
+
 ## 1. Project objective
 
 Build a fully functional, professional, responsive website called GBScout that serves as a centralized informational database for tracking and comparing peptide group buy organizations, individual group buy events, peptide pricing, testing coverage, fees, and event completion timelines.

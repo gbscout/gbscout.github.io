@@ -131,7 +131,7 @@
     "peptideId": "pep-kpv",
     "strength": 30,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 88,
     "currency": "USD",
@@ -139,8 +139,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "Mega Collab Grand Opening GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"KPV 30\". Unit read as mg. Price read as per kit. The flyer does not state the kit size.",
+    "verification": "Documented",
+    "notes": "Listed as \"KPV 30\". Strength in mg. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -149,7 +149,7 @@
     "peptideId": "pep-nad",
     "strength": 1000,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 62,
     "currency": "USD",
@@ -157,8 +157,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "Mega Collab Grand Opening GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"NAD+ 1000 (Buffered)\". Unit read as mg. Price read as per kit. The flyer does not state the kit size.",
+    "verification": "Documented",
+    "notes": "Listed as \"NAD+ 1000 (Buffered)\". Strength in mg. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -167,7 +167,7 @@
     "peptideId": "pep-ghk-cu-kpv",
     "strength": 120,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 105,
     "currency": "USD",
@@ -175,8 +175,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "Mega Collab Grand Opening GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"GHKCu100/KPV 20\". Read as 100 mg GHK-Cu plus 20 mg KPV per vial. Price read as per kit. The flyer does not state the kit size.",
+    "verification": "Documented",
+    "notes": "Listed as \"GHKCu100/KPV 20\". Read as 100 mg GHK-Cu plus 20 mg KPV per vial. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -185,7 +185,7 @@
     "peptideId": "pep-thymosin-alpha-1",
     "strength": 10,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 116,
     "currency": "USD",
@@ -193,8 +193,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "Mega Collab Grand Opening GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"TA-1 10mg\". Price read as per kit. The flyer does not state the kit size.",
+    "verification": "Documented",
+    "notes": "Listed as \"TA-1 10mg\". Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -203,7 +203,7 @@
     "peptideId": "pep-retatrutide",
     "strength": 30,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 80,
     "currency": "USD",
@@ -211,8 +211,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "Mega Collab Grand Opening GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"RT 30\". RT read as retatrutide, unit as mg. Price read as per kit. The flyer does not state the kit size.",
+    "verification": "Documented",
+    "notes": "Listed as \"RT 30\". RT means retatrutide, strength in mg. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -221,7 +221,7 @@
     "peptideId": "pep-retatrutide",
     "strength": 60,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 165,
     "currency": "USD",
@@ -229,8 +229,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "Mega Collab Grand Opening GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"RT 60\". RT read as retatrutide, unit as mg. The flyer shows $175 struck through beside this price, without a date. Price read as per kit. The flyer does not state the kit size.",
+    "verification": "Documented",
+    "notes": "Listed as \"RT 60\". RT means retatrutide, strength in mg. The flyer shows $175 struck through beside this price, without a date. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -239,7 +239,7 @@
     "peptideId": "pep-tirzepatide",
     "strength": 60,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 135,
     "currency": "USD",
@@ -247,8 +247,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "Mega Collab Grand Opening GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"TR 60\". TR read as tirzepatide, unit as mg. Price read as per kit. The flyer does not state the kit size.",
+    "verification": "Documented",
+    "notes": "Listed as \"TR 60\". TR means tirzepatide, strength in mg. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -257,7 +257,7 @@
     "peptideId": "pep-tirzepatide",
     "strength": 100,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 180,
     "currency": "USD",
@@ -265,8 +265,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "Mega Collab Grand Opening GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"TR 100\". TR read as tirzepatide, unit as mg. Price read as per kit. The flyer does not state the kit size.",
+    "verification": "Documented",
+    "notes": "Listed as \"TR 100\". TR means tirzepatide, strength in mg. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -275,7 +275,7 @@
     "peptideId": "pep-5-amino-1mq",
     "strength": 500,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 107,
     "currency": "USD",
@@ -284,16 +284,16 @@
     "revisionOf": null,
     "sourceReference": "Mega Collab Grand Opening GB event flyer, seen 2026-12-24",
     "verification": "Unverified",
-    "notes": "Listed as \"5AM 500 (Chlorine Based)\". 5AM read as 5-Amino-1MQ, unit as mg per vial. Price read as per kit. The flyer does not state the kit size.",
+    "notes": "Listed as \"5AM 500 (Chlorine Based)\". 5AM means 5-Amino-1MQ, strength read as 500 mg per vial, which is not confirmed. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
-    "id": "pr-78-mega-collab-grand-opening-gb-with-b-w-trio-bpc-157-tb-500-20mg",
+    "id": "pr-78-mega-collab-grand-opening-gb-with-b-w-trio-wolverine-20mg",
     "eventId": "ev-78-mega-collab-grand-opening-gb-with-b-w-trio",
-    "peptideId": "pep-bpc-157-tb-500",
+    "peptideId": "pep-wolverine",
     "strength": 20,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 115,
     "currency": "USD",
@@ -301,8 +301,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "Mega Collab Grand Opening GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"Wolverine 20\". Read as a BPC-157 and TB-500 blend, 20 mg combined. The split is not stated. Price read as per kit. The flyer does not state the kit size.",
+    "verification": "Documented",
+    "notes": "Listed as \"Wolverine 20\". BPC-157 with TB-500 or TB4, 20 mg combined. The flyer does not say which, or the split. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -311,7 +311,7 @@
     "peptideId": "pep-retatrutide",
     "strength": 60,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 135,
     "currency": "USD",
@@ -319,8 +319,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "999+ Swap Meet Holiday / End of the Year GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"R60\". R read as retatrutide, unit as mg. Confirmed as a kit price. The kit size is unknown.",
+    "verification": "Documented",
+    "notes": "Listed as \"R60\". R means retatrutide, strength in mg. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -329,7 +329,7 @@
     "peptideId": "pep-eloralintide",
     "strength": 10,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 189,
     "currency": "USD",
@@ -337,8 +337,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "999+ Swap Meet Holiday / End of the Year GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"ELO10\". ELO read as eloralintide, unit as mg. Confirmed as a kit price. The kit size is unknown.",
+    "verification": "Documented",
+    "notes": "Listed as \"ELO10\". ELO means eloralintide, strength in mg. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -347,7 +347,7 @@
     "peptideId": "pep-hgh",
     "strength": 24,
     "strengthUnit": "IU",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 99,
     "currency": "USD",
@@ -355,8 +355,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "999+ Swap Meet Holiday / End of the Year GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"H24iu\". H read as HGH. Confirmed as a kit price. The kit size is unknown.",
+    "verification": "Documented",
+    "notes": "Listed as \"H24iu\". H means HGH. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -365,7 +365,7 @@
     "peptideId": "pep-hgh",
     "strength": 36,
     "strengthUnit": "IU",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 135,
     "currency": "USD",
@@ -373,8 +373,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "999+ Swap Meet Holiday / End of the Year GB event flyer, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"H36iu\". H read as HGH. Confirmed as a kit price. The kit size is unknown.",
+    "verification": "Documented",
+    "notes": "Listed as \"H36iu\". H means HGH. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -383,7 +383,7 @@
     "peptideId": "pep-retatrutide",
     "strength": 15,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 50,
     "currency": "USD",
@@ -392,7 +392,7 @@
     "revisionOf": null,
     "sourceReference": "The Shed New Year’s Special event flyers, seen 2026-12-24",
     "verification": "Documented",
-    "notes": "Listed as \"RETA 15 mg\". Confirmed as a kit price. The kit size is unknown.",
+    "notes": "Listed as \"RETA 15 mg\". Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -401,7 +401,7 @@
     "peptideId": "pep-retatrutide",
     "strength": 20,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 64,
     "currency": "USD",
@@ -410,7 +410,7 @@
     "revisionOf": null,
     "sourceReference": "The Shed New Year’s Special event flyers, seen 2026-12-24",
     "verification": "Documented",
-    "notes": "Listed as \"RETA 20 mg\". Confirmed as a kit price. The kit size is unknown.",
+    "notes": "Listed as \"RETA 20 mg\". Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -419,7 +419,7 @@
     "peptideId": "pep-tirzepatide",
     "strength": 20,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 48,
     "currency": "USD",
@@ -428,7 +428,7 @@
     "revisionOf": null,
     "sourceReference": "The Shed New Year’s Special event flyers, seen 2026-12-24",
     "verification": "Documented",
-    "notes": "Listed as \"TIRZ 20 mg\". Confirmed as a kit price. The kit size is unknown.",
+    "notes": "Listed as \"TIRZ 20 mg\". Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -437,7 +437,7 @@
     "peptideId": "pep-mots-c",
     "strength": 20,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 65,
     "currency": "USD",
@@ -446,7 +446,7 @@
     "revisionOf": null,
     "sourceReference": "The Shed New Year’s Special event flyers, seen 2026-12-24",
     "verification": "Documented",
-    "notes": "Listed as \"MOTSC 20 mg\". Confirmed as a kit price. The kit size is unknown.",
+    "notes": "Listed as \"MOTSC 20 mg\". Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -455,7 +455,7 @@
     "peptideId": "pep-kpv",
     "strength": 10,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 44,
     "currency": "USD",
@@ -464,16 +464,16 @@
     "revisionOf": null,
     "sourceReference": "The Shed New Year’s Special event flyers, seen 2026-12-24",
     "verification": "Documented",
-    "notes": "Listed as \"KPV 10 mg\". Confirmed as a kit price. The kit size is unknown.",
+    "notes": "Listed as \"KPV 10 mg\". Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
-    "id": "pr-16-new-year-s-special-bpc-157-tb-500-10mg",
+    "id": "pr-16-new-year-s-special-bpc-157-tb4-10mg",
     "eventId": "ev-16-new-year-s-special",
-    "peptideId": "pep-bpc-157-tb-500",
+    "peptideId": "pep-bpc-157-tb4",
     "strength": 10,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 65,
     "currency": "USD",
@@ -482,7 +482,7 @@
     "revisionOf": null,
     "sourceReference": "The Shed New Year’s Special event flyers, seen 2026-12-24",
     "verification": "Documented",
-    "notes": "Listed as \"BB10 (TB4)\". Confirmed as a BPC-157 and TB4 blend, 5 mg of each. Confirmed as a kit price. The kit size is unknown.",
+    "notes": "Listed as \"BB10 (TB4)\". Confirmed as a BPC-157 and TB4 blend, 5 mg of each. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -491,7 +491,7 @@
     "peptideId": "pep-ghk-cu",
     "strength": 50,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 26,
     "currency": "USD",
@@ -500,7 +500,7 @@
     "revisionOf": null,
     "sourceReference": "The Shed New Year’s Special event flyers, seen 2026-12-24",
     "verification": "Documented",
-    "notes": "Listed as \"GHKCU 50 mg\". Confirmed as a kit price. The kit size is unknown.",
+    "notes": "Listed as \"GHKCU 50 mg\". Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -509,7 +509,7 @@
     "peptideId": "pep-5-amino-1mq",
     "strength": 50,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 47,
     "currency": "USD",
@@ -517,8 +517,8 @@
     "revisionType": "initial",
     "revisionOf": null,
     "sourceReference": "The Shed New Year’s Special event flyers, seen 2026-12-24",
-    "verification": "Unverified",
-    "notes": "Listed as \"5AM 50 mg\". 5AM read as 5-Amino-1MQ. Confirmed as a kit price. The kit size is unknown.",
+    "verification": "Documented",
+    "notes": "Listed as \"5AM 50 mg\". 5AM means 5-Amino-1MQ. Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   },
   {
@@ -527,7 +527,7 @@
     "peptideId": "pep-dsip",
     "strength": 10,
     "strengthUnit": "mg",
-    "vialsPerKit": null,
+    "vialsPerKit": 10,
     "pricingBasis": "per_kit",
     "price": 54,
     "currency": "USD",
@@ -536,7 +536,7 @@
     "revisionOf": null,
     "sourceReference": "The Shed New Year’s Special event flyers, seen 2026-12-24",
     "verification": "Documented",
-    "notes": "Listed as \"DSIP 10 mg\". Confirmed as a kit price. The kit size is unknown.",
+    "notes": "Listed as \"DSIP 10 mg\". Priced per 10-vial kit, the usual kit size. The flyer does not print it.",
     "lastUpdated": "2026-12-24"
   }
 ]

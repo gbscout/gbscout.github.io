@@ -300,14 +300,21 @@
     "lastUpdated": "2026-12-24"
   },
   {
-    "id": "pep-bpc-157-tb-500",
-    "name": "BPC-157 + TB-500 Blend",
+    "id": "pep-wolverine",
+    "name": "Wolverine Blend",
     "abbreviations": [],
-    "alternativeNames": [
-      "Wolverine"
-    ],
+    "alternativeNames": [],
     "measurementUnit": "mg",
-    "notes": "Strength is the combined total of both ingredients. The ratio can differ between sources.",
+    "notes": "BPC-157 with either TB-500 or TB4. Used when the source does not say which. Strength is the combined total of both ingredients.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-bpc-157-tb4",
+    "name": "BPC-157 + TB4 Blend",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": "Also sold as Wolverine, a name used for the TB-500 version too. Strength is the combined total of both ingredients.",
     "lastUpdated": "2026-12-24"
   },
   {
