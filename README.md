@@ -35,7 +35,7 @@ Commit both files together when a change spans two tables, for example a new eve
 
 ### CSV imports
 
-Download templates from **Import** or `templates/`. The example row is skipped. Columns that point to another record accept an ID, a name or an abbreviation; for events, write the organization and event name together. Separate several values in one cell with `|`. Dates are `2026-01-31`, or `1/31/2026` (month first) as Excel saves them. Unit and pricing basis are always required, because they change the calculations.
+Download templates from **Import** or `templates/`. The example row is skipped. Columns that point to another record accept an ID, a name or an abbreviation; for events, write the organization and event name together. Separate several values in one cell with `|`. Dates are `2026-01-31`, or `1/31/2026` (month first) as Excel saves them. Unit and pricing basis are always required, because they change the calculations. For raw powder sold per gram, use `per_gram` with a strength of 1 `g` and leave `vialsPerKit` blank.
 
 `totalMilligrams`, `pricePerVial` and `pricePerMilligram` are optional. When present, they are checked against the row, which catches unit and kit-size mistakes. They are never stored.
 

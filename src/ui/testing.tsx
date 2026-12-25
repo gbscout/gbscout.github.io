@@ -42,6 +42,7 @@ export function TestingTable({ db, rows, label, hideEvent, brief }: { db: Db; ro
       { key: 'submitted', label: 'Submitted', sort: (t) => t.dateSubmitted, cell: (t) => <DateText value={t.dateSubmitted} /> },
       { key: 'published', label: 'Published', sort: (t) => t.dateResultsPublished, cell: (t) => <DateText value={t.dateResultsPublished} /> },
       { key: 'report', label: 'Report', cell: (t) => (t.reportUrl ? <ExternalLink href={t.reportUrl}>{t.isDemo ? 'Demo link' : 'View report'}</ExternalLink> : <Unknown>No link</Unknown>) },
+      { key: 'notes', label: 'Notes', cell: (t) => t.notes && <div class="cell-notes">{t.notes}</div> },
     ];
     return cols.filter((c): c is Column<TestingRecord> => !!c && (!brief || ['event', 'peptide', 'type', 'published', 'report'].includes(c.key)));
   }, [db, hideEvent, brief]);

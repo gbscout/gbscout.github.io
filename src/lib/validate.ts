@@ -178,6 +178,10 @@ export function validateDataset(ds: Dataset, now = today()): Issue[] {
     const unit = peptides.get(p.peptideId)?.measurementUnit as string | undefined;
     if (unit && isMassUnit(unit) !== isMassUnit(p.strengthUnit))
       add('pricing', p, 'warning', `Strength is in ${p.strengthUnit} but this peptide is normally measured in ${unit}. No conversion is applied.`, 'strengthUnit');
+    if (p.pricingBasis === 'per_gram') {
+      if (p.strength !== 1 || p.strengthUnit !== 'g') add('pricing', p, 'error', 'A price per gram needs a strength of 1 g.', 'strength');
+      if (p.vialsPerKit !== null) add('pricing', p, 'error', 'A price per gram has no kit. Leave vials per kit blank.', 'vialsPerKit');
+    }
     if (p.price === 0) add('pricing', p, 'warning', 'Listed price is 0. Remove the record if the price is unknown.', 'price');
     if (p.recordedDate > now) add('pricing', p, 'warning', 'Price recorded date is in the future.', 'recordedDate');
 

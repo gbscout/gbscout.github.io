@@ -18,6 +18,11 @@ describe('pricing', () => {
     expect(priceMetrics(p({ vialsPerKit: null }))).toEqual({ kitPrice: 150, vialPrice: null, totalMg: null, perMg: null });
     expect(priceMetrics(p({ vialsPerKit: null, pricingBasis: 'per_vial', price: 15 }))).toEqual({ kitPrice: null, vialPrice: 15, totalMg: null, perMg: 0.5 });
   });
+  it('prices raw powder per milligram without inventing a vial or kit', () => {
+    const raw = p({ pricingBasis: 'per_gram', strength: 1, strengthUnit: 'g', vialsPerKit: null, price: 42 });
+    expect(priceMetrics(raw)).toEqual({ kitPrice: null, vialPrice: null, totalMg: null, perMg: 0.042 });
+    expect(feeInclusive(raw, e({ shippingFeeStructure: 'included', adminFeeStructure: 'included', testingFeeStructure: 'included' })).kitTotal).toBeNull();
+  });
   it('normalizes mass units but never IU or volume', () => {
     expect(toMilligrams(500, 'mcg')).toBeCloseTo(0.5);
     expect(toMilligrams(1, 'g')).toBe(1000);

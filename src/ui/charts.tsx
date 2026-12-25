@@ -1,19 +1,20 @@
 /** Small SVG charts. Every chart has a hover and keyboard readout, and a table elsewhere on the page. */
 import type { ComponentChildren } from 'preact';
-import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { useEffect, useMemo, useState } from 'preact/hooks';
 import { isoDate, parseDate, today } from '../lib/calc.ts';
 import { dateOf } from '../lib/format.ts';
 import { go } from '../router.ts';
 
 function useWidth() {
-  const ref = useRef<HTMLDivElement>(null);
+  // Kept in state because a chart with no data has no element until its rows change.
+  const [el, ref] = useState<HTMLDivElement | null>(null);
   const [width, setWidth] = useState(0);
   useEffect(() => {
-    const el = ref.current!;
+    if (!el) return;
     const ro = new ResizeObserver(([e]) => setWidth(Math.floor(e.contentRect.width)));
     ro.observe(el);
     return () => ro.disconnect();
-  }, []);
+  }, [el]);
   return [ref, width] as const;
 }
 

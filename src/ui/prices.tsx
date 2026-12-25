@@ -2,7 +2,7 @@ import { useMemo } from 'preact/hooks';
 import { feeInclusive, parseDate, stats } from '../lib/calc.ts';
 import type { PriceRow } from '../lib/db.ts';
 import { strengthKey } from '../lib/filters.ts';
-import { count, date, money, percent, perMg } from '../lib/format.ts';
+import { BASIS_UNIT, count, date, money, percent, perMg } from '../lib/format.ts';
 import { setParams } from '../router.ts';
 import { DateText, Empty, EventLink, Facts, Panel, Segmented, SourceText, Unknown, eventLabel } from './base.tsx';
 import { OTHER, SERIES, TimeScatter, type Series } from './charts.tsx';
@@ -92,7 +92,9 @@ export function PriceExplorer({ rows, params, title = 'Price history' }: { rows:
 
   const fmt = (v: number) => (normalized ? perMg(v, currency) : money(v, currency));
   const onePeptide = peptides.size === 1;
-  const comparable = onePeptide && (normalized || strengths.size === 1);
+  // Raw powder is far cheaper by weight than filled vials, so one average would describe neither.
+  const mixedForm = onePeptide && new Set(inCurrency.filter((r) => metricValue(r, metric, kits) !== null).map(isRaw)).size > 1;
+  const comparable = onePeptide && !mixedForm && (normalized || strengths.size === 1);
   const others = perCurrency.filter(([c]) => c !== currency);
   const fees = metric === 'feeKit' || metric === 'feeMg';
   return (
@@ -130,7 +132,7 @@ export function PriceExplorer({ rows, params, title = 'Price history' }: { rows:
             />
           ) : (
             <p class="note">
-              {onePeptide ? 'Averages are hidden because different strengths are mixed. Choose one strength, or use price per mg.' : 'Averages are hidden because several peptides are mixed. Choose one peptide to see them.'}
+              {mixedForm ? 'Averages are hidden because raw powder and filled vials are mixed. Choose a strength to see them (raw powder is listed as 1 g).' : onePeptide ? 'Averages are hidden because different strengths are mixed. Choose one strength, or use price per mg.' : 'Averages are hidden because several peptides are mixed. Choose one peptide to see them.'}
             </p>
           )}
         </>
@@ -148,7 +150,8 @@ export function PriceExplorer({ rows, params, title = 'Price history' }: { rows:
   );
 }
 
-export const VialPrice = ({ p }: { p: PriceRow }) => (p.m.vialPrice === null ? <Unknown title="The kit size is unknown." /> : <>{money(p.m.vialPrice, p.rec.currency)}</>);
+const isRaw = (p: PriceRow) => p.rec.pricingBasis === 'per_gram';
+export const VialPrice = ({ p }: { p: PriceRow }) => (isRaw(p) ? <Unknown title="Sold as raw powder, not in vials.">Not applicable</Unknown> : p.m.vialPrice === null ? <Unknown title="The kit size is unknown." /> : <>{money(p.m.vialPrice, p.rec.currency)}</>);
 export const MgPrice = ({ p }: { p: PriceRow }) =>
   p.m.perMg !== null ? (
     <>{perMg(p.m.perMg, p.rec.currency)}</>
@@ -170,7 +173,7 @@ export function PriceTable({ rows, label, hide = [], kits = 1, fees = false }: {
         cell: (p) => `${p.rec.strength.toLocaleString('en-US')} ${p.rec.strengthUnit}`,
       },
       !hide.includes('event') && { key: 'event', label: 'Event', sort: (p) => eventLabel(p.event), cell: (p) => <EventLink e={p.event} /> },
-      { key: 'kit', label: 'Kit size', num: true, sort: (p) => p.rec.vialsPerKit, cell: (p) => (p.rec.vialsPerKit === null ? <Unknown /> : count(p.rec.vialsPerKit, 'vial')) },
+      { key: 'kit', label: 'Kit size', num: true, sort: (p) => p.rec.vialsPerKit, cell: (p) => (isRaw(p) ? 'Raw powder' : p.rec.vialsPerKit === null ? <Unknown /> : count(p.rec.vialsPerKit, 'vial')) },
       {
         key: 'price',
         label: 'Listed price',
@@ -178,7 +181,8 @@ export function PriceTable({ rows, label, hide = [], kits = 1, fees = false }: {
         sort: (p) => p.rec.price,
         cell: (p) => (
           <span class={p.corrected ? 'struck' : ''}>
-            {money(p.rec.price, p.rec.currency)} <small>{p.rec.pricingBasis === 'per_kit' ? 'kit' : 'vial'}</small>
+            {money(p.rec.price, p.rec.currency)} <small>{BASIS_UNIT[p.rec.pricingBasis]}</small>
+            {p.rec.verification === 'Unverified' && <small class="tag">Unverified</small>}
           </span>
         ),
       },
@@ -221,6 +225,7 @@ export function PriceTable({ rows, label, hide = [], kits = 1, fees = false }: {
         ),
       },
       { key: 'source', label: 'Source', cell: (p) => <SourceText source={p.rec.sourceReference} verification={p.rec.verification} /> },
+      { key: 'notes', label: 'Notes', cell: (p) => p.rec.notes && <div class="cell-notes">{p.rec.notes}</div> },
     ];
     return cols.filter((c): c is Column<PriceRow> => !!c);
   }, [hide.join(), kits, fees]);
