@@ -44,7 +44,7 @@ describe('CSV', () => {
     expect(errors).toEqual(['Required column "strengthUnit" is missing.', 'Required column "pricingBasis" is missing.']);
   });
   it('skips the example row in every template', () => {
-    for (const t of TABLE_NAMES) expect(csvToRecords(t, csvTemplate(t), fixture())).toEqual({ rows: [], errors: [] });
+    for (const t of TABLE_NAMES) expect(csvToRecords(t, csvTemplate(t), fixture())).toMatchObject({ rows: [], errors: [] });
   });
 });
 

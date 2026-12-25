@@ -189,10 +189,10 @@ export function validateDataset(ds: Dataset, now = today()): Issue[] {
       else successor.set(p.revisionOf, p.id);
       if (prev) {
         if (prev.id === p.id) add('pricing', p, 'error', 'A record cannot revise itself.', 'revisionOf');
-        if (prev.eventId !== p.eventId) add('pricing', p, 'error', 'A revision must belong to the same event as the record it revises.', 'revisionOf');
+        if (p.revisionType === 'price_change' && prev.eventId !== p.eventId) add('pricing', p, 'error', 'A price change must belong to the same event as the record it revises.', 'revisionOf');
         if (p.revisionType === 'price_change' && (prev.peptideId !== p.peptideId || prev.strength !== p.strength || prev.strengthUnit !== p.strengthUnit))
           add('pricing', p, 'error', 'A price change must be for the same peptide and strength.', 'revisionOf');
-        if (prev.recordedDate > p.recordedDate) add('pricing', p, 'error', `A revision cannot be dated before the record it revises (${prev.recordedDate}).`, 'recordedDate');
+        if (p.revisionType === 'price_change' && prev.recordedDate > p.recordedDate) add('pricing', p, 'error', `A price change cannot be dated before the record it revises (${prev.recordedDate}).`, 'recordedDate');
       }
     }
   }

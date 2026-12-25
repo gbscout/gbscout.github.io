@@ -116,9 +116,9 @@ export interface ParsedRow {
   errors: string[];
 }
 
-export function csvToRecords(table: TableName, text: string, ds: Dataset): { rows: ParsedRow[]; errors: string[] } {
+export function csvToRecords(table: TableName, text: string, ds: Dataset): { rows: ParsedRow[]; errors: string[]; columns: string[] } {
   const [header, ...body] = parseDelimited(text);
-  if (!header) return { rows: [], errors: ['The file is empty.'] };
+  if (!header) return { rows: [], errors: ['The file is empty.'], columns: [] };
   const fields = TABLES[table].fields;
   const errors: string[] = [];
   const find = (h: string) => fields.find((f) => nameKey(f.name) === nameKey(h) || nameKey(f.label) === nameKey(h));
@@ -137,7 +137,7 @@ export function csvToRecords(table: TableName, text: string, ds: Dataset): { row
   for (const f of fields)
     if (f.required && f.initial !== undefined && !['strengthUnit', 'measurementUnit', 'pricingBasis'].includes(f.name)) defaults[f.name] = f.initial;
   for (const f of fields) if (f.required && f.kind !== 'id' && !(f.name in defaults) && !names.includes(f.name)) errors.push(`Required column "${f.name}" is missing.`);
-  if (errors.length) return { rows: [], errors };
+  if (errors.length) return { rows: [], errors, columns: [] };
 
   const resolve = makeResolver(ds);
   const rows: ParsedRow[] = [];
@@ -193,5 +193,5 @@ export function csvToRecords(table: TableName, text: string, ds: Dataset): { row
     }
     rows.push({ line: i + 2, record, errors: errs });
   });
-  return { rows, errors };
+  return { rows, errors, columns: names as string[] };
 }
