@@ -1,0 +1,340 @@
+[
+  {
+    "id": "pep-semaglutide",
+    "name": "Semaglutide",
+    "abbreviations": [
+      "SEMA"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-tirzepatide",
+    "name": "Tirzepatide",
+    "abbreviations": [
+      "TIRZ",
+      "TZP"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-retatrutide",
+    "name": "Retatrutide",
+    "abbreviations": [
+      "RETA"
+    ],
+    "alternativeNames": [
+      "LY3437943"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-cagrilintide",
+    "name": "Cagrilintide",
+    "abbreviations": [
+      "CAGRI"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-bpc-157",
+    "name": "BPC-157",
+    "abbreviations": [
+      "BPC"
+    ],
+    "alternativeNames": [
+      "Body Protection Compound-157"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-tb-500",
+    "name": "Thymosin Beta-4",
+    "abbreviations": [
+      "TB4"
+    ],
+    "alternativeNames": [
+      "TB-500"
+    ],
+    "measurementUnit": "mg",
+    "notes": "Often listed as TB-500, a name also used for a shorter fragment. Check what the source describes.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-ghk-cu",
+    "name": "GHK-Cu",
+    "abbreviations": [
+      "GHK"
+    ],
+    "alternativeNames": [
+      "Copper Tripeptide-1"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-ipamorelin",
+    "name": "Ipamorelin",
+    "abbreviations": [
+      "IPA"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-cjc-1295-no-dac",
+    "name": "CJC-1295 without DAC",
+    "abbreviations": [
+      "CJC no DAC"
+    ],
+    "alternativeNames": [
+      "Modified GRF 1-29",
+      "Mod GRF 1-29"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-tesamorelin",
+    "name": "Tesamorelin",
+    "abbreviations": [
+      "TESA"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-mots-c",
+    "name": "MOTS-c",
+    "abbreviations": [
+      "MOTS"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-epitalon",
+    "name": "Epitalon",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Epithalon"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-selank",
+    "name": "Selank",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-semax",
+    "name": "Semax",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-thymosin-alpha-1",
+    "name": "Thymosin Alpha-1",
+    "abbreviations": [
+      "TA1"
+    ],
+    "alternativeNames": [
+      "Thymalfasin"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-hcg",
+    "name": "Human Chorionic Gonadotropin",
+    "abbreviations": [
+      "HCG"
+    ],
+    "alternativeNames": [],
+    "measurementUnit": "IU",
+    "notes": "Measured in IU. No conversion to milligrams is applied.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-pdrn",
+    "name": "PDRN",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Polydeoxyribonucleotide"
+    ],
+    "measurementUnit": "mg",
+    "notes": "A DNA fragment mixture, not a peptide.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-ahk-cu",
+    "name": "AHK-Cu",
+    "abbreviations": [
+      "AHK"
+    ],
+    "alternativeNames": [
+      "Copper Tripeptide-3"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-syn-ake",
+    "name": "Syn-Ake",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Dipeptide Diaminobutyroyl Benzylamide Diacetate"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-snap-8",
+    "name": "SNAP-8",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Acetyl Octapeptide-3"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-matrixyl-3000",
+    "name": "Matrixyl 3000",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": "A blend of palmitoyl tripeptide-1 and palmitoyl tetrapeptide-7.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-kpv",
+    "name": "KPV",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Lysine-Proline-Valine"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-nad",
+    "name": "NAD+",
+    "abbreviations": [
+      "NAD"
+    ],
+    "alternativeNames": [
+      "Nicotinamide Adenine Dinucleotide"
+    ],
+    "measurementUnit": "mg",
+    "notes": "A coenzyme, not a peptide.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-5-amino-1mq",
+    "name": "5-Amino-1MQ",
+    "abbreviations": [],
+    "alternativeNames": [
+      "5-Amino-1-methylquinolinium"
+    ],
+    "measurementUnit": "mg",
+    "notes": "A small molecule, not a peptide. Sold as different salts, so check which one the source describes.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-eloralintide",
+    "name": "Eloralintide",
+    "abbreviations": [],
+    "alternativeNames": [
+      "LY3841136"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-hgh",
+    "name": "Human Growth Hormone",
+    "abbreviations": [
+      "HGH"
+    ],
+    "alternativeNames": [
+      "Somatropin"
+    ],
+    "measurementUnit": "IU",
+    "notes": "Measured in IU. No conversion to milligrams is applied.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-wolverine",
+    "name": "Wolverine Blend",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": "BPC-157 with either TB-500 or TB4. Used when the source does not say which. Strength is the combined total of both ingredients.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-bpc-157-tb4",
+    "name": "BPC-157 + TB4 Blend",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": "Also sold as Wolverine, a name used for the TB-500 version too. Strength is the combined total of both ingredients.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-ghk-cu-kpv",
+    "name": "GHK-Cu + KPV Blend",
+    "abbreviations": [],
+    "alternativeNames": [],
+    "measurementUnit": "mg",
+    "notes": "Strength is the combined total of both ingredients.",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "pep-dsip",
+    "name": "DSIP",
+    "abbreviations": [],
+    "alternativeNames": [
+      "Delta Sleep-Inducing Peptide"
+    ],
+    "measurementUnit": "mg",
+    "notes": null,
+    "lastUpdated": "2026-12-24"
+  }
+]

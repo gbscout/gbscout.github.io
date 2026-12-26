@@ -1,0 +1,299 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GBScout pricing records",
+  "$comment": "Generated from src/lib/model.ts by \"npm run generate:schemas\". Do not edit by hand.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "eventId",
+      "peptideId",
+      "strength",
+      "strengthUnit",
+      "pricingBasis",
+      "price",
+      "currency",
+      "recordedDate",
+      "revisionType",
+      "verification"
+    ],
+    "properties": {
+      "id": {
+        "title": "Pricing Record ID",
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "eventId": {
+        "title": "Event",
+        "$comment": "ID from data/events.json",
+        "type": "string",
+        "minLength": 1
+      },
+      "peptideId": {
+        "title": "Peptide",
+        "$comment": "ID from data/peptides.json",
+        "type": "string",
+        "minLength": 1
+      },
+      "vendorId": {
+        "title": "Vendor",
+        "description": "Who supplies this product. Leave as unknown when the source does not say.",
+        "$comment": "ID from data/vendors.json",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "strength": {
+        "title": "Strength per vial",
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "strengthUnit": {
+        "title": "Strength unit",
+        "type": "string",
+        "enum": [
+          "mg",
+          "mcg",
+          "g",
+          "IU",
+          "mL"
+        ]
+      },
+      "vialsPerKit": {
+        "title": "Vials per kit",
+        "description": "Leave blank when unknown.",
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1
+      },
+      "kitSizeSource": {
+        "title": "Kit size is",
+        "description": "Choose Assumed when the source does not print the kit size. The site then marks it beside the price.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "stated",
+          "assumed",
+          null
+        ]
+      },
+      "pricingBasis": {
+        "title": "Pricing basis",
+        "description": "For raw powder sold per gram, enter a strength of 1 g and leave vials per kit blank.",
+        "type": "string",
+        "enum": [
+          "per_kit",
+          "per_vial",
+          "per_gram"
+        ]
+      },
+      "price": {
+        "title": "Listed price",
+        "type": "number",
+        "minimum": 0
+      },
+      "currency": {
+        "title": "Currency",
+        "description": "Three-letter code, such as USD.",
+        "type": "string",
+        "minLength": 1
+      },
+      "recordedDate": {
+        "title": "Price recorded date",
+        "description": "Date the price was observed.",
+        "type": "string",
+        "format": "date"
+      },
+      "revisionType": {
+        "title": "Revision type",
+        "type": "string",
+        "enum": [
+          "initial",
+          "price_change",
+          "correction"
+        ]
+      },
+      "revisionOf": {
+        "title": "Revises pricing record",
+        "description": "ID of the earlier record this one replaces.",
+        "$comment": "ID from data/pricing.json",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "massGuarantee": {
+        "title": "Mass guarantee",
+        "description": "What the vendor promises, not a test result. Leave as unknown when the source does not say.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "guaranteed",
+          "not_offered",
+          null
+        ]
+      },
+      "massMinPercent": {
+        "title": "Minimum mass (% of label)",
+        "description": "Enter 100 for at least the labeled amount, or 95 for a tolerance of 5% under. Leave blank when not stated.",
+        "type": [
+          "number",
+          "null"
+        ],
+        "exclusiveMinimum": 0
+      },
+      "purityGuarantee": {
+        "title": "Purity guarantee",
+        "description": "Leave as unknown when the source does not say.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "guaranteed",
+          "not_offered",
+          null
+        ]
+      },
+      "purityMinPercent": {
+        "title": "Minimum purity (%)",
+        "description": "Enter 99 for 99%. Leave blank when not stated.",
+        "type": [
+          "number",
+          "null"
+        ],
+        "exclusiveMinimum": 0,
+        "maximum": 100
+      },
+      "endotoxinGuarantee": {
+        "title": "Endotoxin guarantee",
+        "description": "Leave as unknown when the source does not say.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "guaranteed",
+          "not_offered",
+          null
+        ]
+      },
+      "endotoxinUnit": {
+        "title": "Endotoxin limit unit",
+        "description": "As stated by the vendor. The two are never converted.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "EU/vial",
+          "EU/mg",
+          null
+        ]
+      },
+      "endotoxinLimit": {
+        "title": "Maximum endotoxins (EU)",
+        "description": "Leave blank when not stated.",
+        "type": [
+          "number",
+          "null"
+        ],
+        "exclusiveMinimum": 0
+      },
+      "dimerGuarantee": {
+        "title": "HGH dimer guarantee",
+        "description": "For human growth hormone. Leave as unknown for other products.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "guaranteed",
+          "not_offered",
+          null
+        ]
+      },
+      "dimerMaxPercent": {
+        "title": "Maximum dimer (%)",
+        "description": "Enter 2 for 2%. Leave blank when not stated.",
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 100
+      },
+      "reshipGuarantee": {
+        "title": "Reship if seized",
+        "description": "Whether the vendor sends a replacement when a package is seized.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "guaranteed",
+          "not_offered",
+          null
+        ]
+      },
+      "guaranteeTerms": {
+        "title": "Guarantee terms",
+        "description": "Conditions, such as what the vendor does when a guarantee is missed, or how many reships are included.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "sourceReference": {
+        "title": "Source reference",
+        "description": "A public link, or a short description of where this came from.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "verification": {
+        "title": "Verification",
+        "description": "Choose Documented only when the source reference supports this record.",
+        "type": "string",
+        "enum": [
+          "Documented",
+          "Unverified"
+        ]
+      },
+      "notes": {
+        "title": "Notes",
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "lastUpdated": {
+        "title": "Last updated",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "isDemo": {
+        "title": "Demonstration record",
+        "type": "boolean"
+      }
+    }
+  }
+}
